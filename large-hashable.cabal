@@ -74,10 +74,11 @@ benchmark large-hashable-benchmark
                      , safecopy
                      , text
                      , deepseq
-                     , cryptohash
+                     , cryptohash-md5
+                     , cryptohash-sha256
+                     , cryptohash-sha512
                      , bytestring
                      , cereal
-                     , byteable
                      , transformers
                      , bytes
   build-tool-depends:  cpphs:cpphs
